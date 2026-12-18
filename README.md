@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey folks, I'm KSRodriguez218 🐛
 
-<!--
-**KSRodriguez218/KSRodriguez218** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building cool things on the internet. Site reliability engineer.
 
-Here are some ideas to get you started:
+> Hi! I'm a CS student. Building things with Python & FastAPI. Enjoys baking. 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** Python & Flask, Python, Zig, Go & Docker, Lua
+
+### About me
+
+- 💬 Ask me about testing
+- 🔭 Currently building a local-first app
+- 🎯 Interested in self-hosting and Linux
+- 🌱 Learning Croatian and Estonian
+
+### Off-screen
+
+- Big on plants
+- Trying to keep the plants alive
+
+_Have a good one!_
